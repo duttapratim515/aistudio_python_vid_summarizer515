@@ -1,0 +1,8 @@
+{
+  "name": "Python Code-Along Guide Generator",
+  "description": "An AI-powered tool that transforms Python tutorial videos into structured, step-by-step technical guides with execution-point code snapshots and expert commentary.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
